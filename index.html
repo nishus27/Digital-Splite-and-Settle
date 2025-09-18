@@ -1,0 +1,80 @@
+ <!DOCTYPE html>
+<html>
+<head>
+  <title>Split & Settle</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f9fc;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .container {
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      text-align: center;
+      width: 350px;
+      position: relative;
+    }
+    .banner {
+      font-size: 22px;
+      font-weight: bold;
+      color: #4CAF50;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .banner span {
+      margin-left: 8px;
+      color: #333;
+    }
+    input {
+      width: 90%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background: #45a049;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="banner">⚡ Split <span>&</span> Settle</div>
+    <input id="groupName" placeholder="Enter group name" />
+    <button onclick="enterGroup()">Enter</button>
+  </div>
+
+  <script>
+    function enterGroup() {
+      const g = document.getElementById("groupName").value.trim();
+      if(g){
+        window.location.href = "group.html?group=" + encodeURIComponent(g);
+      } else {
+        alert("Please enter a group name!");
+      }
+    }
+  </script>
+</body>
+</html>
